@@ -1,7 +1,7 @@
 # 🏎️ F1 StrategyLab
 ### Machine Learning-Based Lap Time Prediction and Pit Stop Strategy Optimization
 
-F1 StrategyLab is a machine learning project that predicts Formula 1 lap times and compares different pit-stop strategies using historical race data.
+Machine Learning-Based Lap Time Prediction and Pit Stop Strategy Optimization using Formula 1 race data.
 
 The project combines Python, data analysis, machine learning, and an interactive Streamlit dashboard to explore how tyre conditions and race information can influence race strategy.
 
@@ -126,4 +126,4 @@ The model was trained using combined Bahrain and Saudi Arabian race data.
 | RMSE | 1.000 s |
 | R² | 0.955 |
 
-**Evaluation note:** The multi-race experiment used a random split of combined
+**Evaluation note:** The multi-race experiment used a random train-test split of the combined Bahrain and Saudi Arabian datasets. Since laps from both races were represented in the training and testing sets, these results measure performance on a mixed-race holdout, not generalisation to a completely unseen circuit. The Australian Grand Prix dataset was reserved for a separate validation experiment.
